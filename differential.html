@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ME 4323 | Jinsei Murakawa</title>
+<meta name="description" content="Jinsei Murakawa, WPI mechanical engineering BS/MS student seeking a Summer 2027 internship.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="MAZ-64227 heavy-truck differential redesign | Jinsei Murakawa">
+<meta property="og:description" content="WPI mechanical engineering BS/MS student seeking a Summer 2027 internship.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MAZ-64227 heavy-truck differential redesign | Jinsei Murakawa">
+<meta name="twitter:description" content="WPI mechanical engineering BS/MS student seeking a Summer 2027 internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="sheet.js"></script>
+</head>
+<body>
+<header class="sheet-bar wrap">
+  <a href="index.html">JM / SHEET 01</a>
+  <nav aria-label="Sections"><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></nav>
+</header>
+<main id="top" class="wrap case-page">
+  <a class="case-back mono" href="index.html#projects">← Back to all projects</a>
+  <header>
+        <p class="mono label">P-02 / ME 4323</p>
+        <h1 class="case-title">MAZ-64227 heavy-truck differential redesign</h1>
+        <p class="meta">Team course project · Summer 2026</p>
+        <p class="case-problem">Reduce thrust loading in the MAZ-64227 differential and design a dog clutch.</p>
+      </header>
+  <article class="spec">
+      
+      <div class="spec-body">
+        <div class="drawing">
+          <svg viewBox="0 0 360 240" role="img" aria-label="SolidWorks gear section and dog clutch close-up with numbered callouts">
+            <image href="MAZ64227_Gear_Section.png" x="0" y="16" width="246" height="206"/>
+            <image href="MAZ64227_Dog_Clutch.png" x="249" y="73" width="109" height="105"/>
+            <g class="callout"><path d="M36 53h24l10 12m142 118h-10v-25m122-104h-20l-14 35"/><circle cx="26" cy="53" r="10"/><circle cx="222" cy="183" r="10"/><circle cx="334" cy="54" r="10"/><text x="26" y="57">1</text><text x="222" y="187">2</text><text x="334" y="58">3</text></g>
+          </svg>
+          <p class="mono caption">Fig. 02 / Component schematic · NTS</p>
+        </div>
+        <ol class="notes">
+          <li><h4>Side gear and pinion</h4><p>Tooth counts changed from <b>16/11</b> to <b>18/13</b>, with a <b>7 mm</b> module. Axial force fell from <b>5.78</b> to <b>5.06 kN</b> (<b>−12.46%</b>). Thrust pressure fell from <b>1.03</b> to <b>0.90 MPa</b>.</p></li>
+          <li><h4>Side-gear thrust washer</h4><p>Outer diameter increased from <b>110</b> to <b>124 mm</b>, adding <b>45.1%</b> in area. Thrust pressure fell from <b>0.90</b> to <b>0.62 MPa</b> (<b>−31.1%</b>), for a total reduction of <b>39.8%</b>.</p></li>
+          <li><h4>Dog clutch</h4><p><b>6 teeth</b>, <b>2,490 N·m</b> design torque, and <b>50.3 MPa</b> bearing stress against an allowable range of <b>500–740 MPa</b>.</p></li>
+        </ol>
+      </div>
+    <div class="spec-details">
+  <h4 class="mono label">Truck specifications</h4>
+  <dl class="rows">
+    <div><dt>Truck</dt><dd><span class="mono">38-ton 6×4 MAZ-64227</span></dd></div>
+    <div><dt>Engine</dt><dd><span class="mono">236.5 kW</span> at <span class="mono">2,100 rpm</span></dd></div>
+    <div><dt>Top speed</dt><dd>About <span class="mono">92 km/h</span></dd></div>
+    <div><dt>Differential input torque</dt><dd><span class="mono">1,660 N·m</span></dd></div>
+  </dl>
+  <div class="spec-scroll" tabindex="0" role="region" aria-label="Section 3 / Gear redesign">
+  <table class="spec-table">
+    <caption>Section 3 / Gear redesign</caption>
+    <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+    <tbody><tr><th scope="row">Axial force</th><td>5.78 kN</td><td>5.06 kN</td><td>−12.46%</td></tr><tr><th scope="row">Thrust pressure</th><td>1.03 MPa</td><td>0.90 MPa</td><td>−12.62%</td></tr><tr><th scope="row">Design area</th><td>8,624 mm²</td><td>11,466 mm²</td><td>+33.0%</td></tr><tr><th scope="row">Power loading</th><td>0.0247 kW/mm²</td><td>0.0186 kW/mm²</td><td>−24.8%</td></tr><tr><th scope="row">Torque loading</th><td>0.1925 N·m/mm²</td><td>0.1448 N·m/mm²</td><td>−24.8%</td></tr></tbody>
+  </table>
+</div>
+  <div class="spec-scroll" tabindex="0" role="region" aria-label="Section 4 / Washer, bushing, and spider">
+  <table class="spec-table">
+    <caption>Section 4 / Washer, bushing, and spider</caption>
+    <thead><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+    <tbody><tr><th scope="row">Washer outer diameter</th><td>110 mm</td><td>124 mm</td><td>+12.5%</td></tr><tr><th scope="row">Washer inner diameter</th><td>70.5 mm</td><td>70.5 mm</td><td>Unchanged</td></tr><tr><th scope="row">Washer area</th><td>5,599 mm²</td><td>8,124 mm²</td><td>+45.1%</td></tr><tr><th scope="row">Washer thrust pressure</th><td>0.90 MPa</td><td>0.62 MPa</td><td>−31.1%</td></tr><tr><th scope="row">Total thrust pressure</th><td>1.03 MPa</td><td>0.62 MPa</td><td>−39.8%</td></tr><tr><th scope="row">Pinion bushing force</th><td>14,821 N</td><td>13,175 N</td><td></td></tr><tr><th scope="row">Pinion bushing pressure</th><td>15.70 MPa</td><td>13.96 MPa</td><td>−11.1%</td></tr><tr><th scope="row">Spider pin force</th><td>4,882 N</td><td>4,882 N</td><td>Unchanged</td></tr><tr><th scope="row">Spider pin contact area</th><td>800 mm²</td><td>800 mm²</td><td>Unchanged</td></tr><tr><th scope="row">Spider pin pressure</th><td>6.10 MPa</td><td>6.10 MPa</td><td>Unchanged</td></tr></tbody>
+  </table>
+</div>
+  <div class="spec-scroll" tabindex="0" role="region" aria-label="Dog clutch specifications">
+  <table class="spec-table">
+    <caption>Dog clutch specifications</caption>
+    <thead><tr><th scope="col">Parameter</th><th scope="col">Value</th></tr></thead>
+    <tbody><tr><th scope="row">Teeth</th><td>6</td></tr><tr><th scope="row">Tooth height</th><td>10 mm</td></tr><tr><th scope="row">Engagement</th><td>15 mm</td></tr><tr><th scope="row">Average radius</th><td>55 mm</td></tr><tr><th scope="row">Face angle</th><td>5°</td></tr><tr><th scope="row">Bearing stress</th><td>50.3 MPa</td></tr><tr><th scope="row">Allowable bearing stress</th><td>500–740 MPa</td></tr><tr><th scope="row">Design torque</th><td>2,490 N·m (1,660 N·m × 1.5 safety factor)</td></tr><tr><th scope="row">Return spring force</th><td>250 N</td></tr><tr><th scope="row">Return spring rate</th><td>16.67 N/mm</td></tr></tbody>
+  </table>
+</div>
+  <p><span class="mono label">Next steps</span><br>Verify bevel contact and backlash. Establish clutch travel, clearance, and retention before prototype fit checks.</p>
+</div>
+    </article>
+  <footer class="case-next mono">
+    <a href="mplab.html">Read the MP-LAB case study →</a>
+  </footer>
+</main>
+</body>
+</html>

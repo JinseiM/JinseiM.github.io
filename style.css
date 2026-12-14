@@ -94,3 +94,28 @@ address > * { display: block; }
 @media (prefers-reduced-motion: reduce) {
   body::before, .callout { animation: none; transition: none; }
 }
+
+.spec-details { border-top: 1px solid var(--rule); padding: 16px 0 20px; }
+.spec-details > p { margin: 14px 0 0; }
+.spec-details > .label { margin: 0 0 8px; }
+.spec-scroll { overflow-x: auto; margin-top: 18px; }
+.spec-table { width: 100%; border-collapse: collapse; text-align: left; font-size: .88rem; }
+.spec-table caption { text-align: left; padding-bottom: 8px; color: var(--blue); font: 500 .75rem var(--mono); text-transform: uppercase; }
+.spec-table th, .spec-table td { padding: 8px 12px; border-block: 1px solid var(--rule); }
+.spec-table th:first-child { padding-left: 0; }
+.spec-table thead th, .spec-table td, .spec-table th[scope="row"] { font-family: var(--mono); }
+.spec-table td { white-space: nowrap; }
+.spec-table td:last-child { white-space: normal; min-width: 7ch; }
+.notes .work-list { margin: 4px 0 0; padding-left: 1.2em; list-style: disc; }
+.notes .work-list li { padding: 0; border: 0; counter-increment: none; }
+.notes .work-list li::before { content: none; }
+
+.case-page { padding-block: 26px 58px; }
+.case-back { display: inline-block; margin-bottom: 24px; }
+.case-title { font-size: clamp(2.3rem, 6.5vw, 5rem); letter-spacing: -.06em; line-height: 1; margin: 8px 0 12px; }
+.case-problem { margin: 8px 0 0; }
+.case-page > .spec { margin-top: 22px; margin-bottom: 0; }
+.case-read, .case-next { border-top: 1px solid var(--rule); padding: 14px 0; margin: 0; }
+.case-next { margin-top: 24px; }
+.project-summary .notes li { padding-block: 12px; }
+.project-summary .notes li::before { top: 12px; }

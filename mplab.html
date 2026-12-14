@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP-LAB | Jinsei Murakawa</title>
+<meta name="description" content="Jinsei Murakawa, WPI mechanical engineering BS/MS student seeking a Summer 2027 internship.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Molten-salt magnesium electrolysis | Jinsei Murakawa">
+<meta property="og:description" content="WPI mechanical engineering BS/MS student seeking a Summer 2027 internship.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Molten-salt magnesium electrolysis | Jinsei Murakawa">
+<meta name="twitter:description" content="WPI mechanical engineering BS/MS student seeking a Summer 2027 internship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="sheet.js"></script>
+</head>
+<body>
+<header class="sheet-bar wrap">
+  <a href="index.html">JM / SHEET 01</a>
+  <nav aria-label="Sections"><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></nav>
+</header>
+<main id="top" class="wrap case-page">
+  <a class="case-back mono" href="index.html#projects">← Back to all projects</a>
+  <header>
+        <p class="mono label">P-01 / MP-LAB</p>
+        <h1 class="case-title">Molten-salt magnesium electrolysis</h1>
+        <p class="meta">WPI undergraduate researcher · Prof. Adam Powell · May to Oct 2026</p>
+        <p class="case-problem">Scale molten-salt magnesium electrolysis and recover magnesium from the alloy.</p>
+      </header>
+  <article class="spec">
+      
+      <div class="spec-body">
+        <div class="drawing">
+          <svg viewBox="0 0 360 240" role="img" aria-label="Concept sketch with callouts for the electrolysis cell, distiller, and fabrication work">
+            <path class="centerline" d="M102 31v175m157-175v175M25 135h310"/>
+            <path d="M52 91v94h100V91M45 91h114M58 139h88M68 144l-10 10m28-10-20 20m38-20-20 20m38-20-20 20m38-20-20 20M77 54h13v72H77zm46 0h13v72h-13z"/>
+            <path d="M212 108h91v77h-91zM205 108h105m-88 50h71m-56-50V79h47v29m-47-29 21-16 26 16m-62 99h71"/>
+            <g class="callout"><path d="M32 48h26l22 20m245 18h-24l-17 16M175 207h-22l-19-22"/><circle cx="22" cy="48" r="10"/><circle cx="335" cy="86" r="10"/><circle cx="185" cy="207" r="10"/><text x="22" y="52">1</text><text x="335" y="90">2</text><text x="185" y="211">3</text></g>
+          </svg>
+          <p class="mono caption">Fig. 01 / Process schematic · NTS</p>
+        </div>
+        <ol class="notes">
+          <li><h4>Electrolysis</h4><p>The team ran electrolysis at <b>500 A</b> with carbon anodes and sustained <b>1 A/cm²</b>. The anode effect occurred at about <b>1.5 A/cm²</b>.</p></li>
+          <li><h4>Distillation</h4><p>The team distilled <b>40:60 Mg:Sn</b> at <b>950–1050 °C</b> with a hold of about <b>3.5 h</b>. The condensate contained <b>98.3 wt% Mg</b>, with about <b>60.5% recovery</b>.</p></li>
+          <li><h4>My work</h4>
+            <ul class="work-list">
+              <li>CAD redesign of the cell and distiller.</li>
+              <li>Plasma cutting and welding, including revised welds for leaks, heat loss, and reusability.</li>
+              <li>COMSOL heating simulations.</li>
+              <li>Chemical tests and Excel analysis.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+      <p class="publication"><span class="mono label">Publication</span><br>Co-author (3rd of 10), “Scaling Hall–Héroult Compatible Magnesium Primary Production,” <i>Magnesium Technology 2027</i> (TMS 2027, Orlando).</p>
+    <div class="spec-details">
+  <h4 class="mono label">Cell specifications</h4>
+  <dl class="rows">
+    <div><dt>500 A cell</dt><dd>Graphite crucible, <span class="mono">35 cm OD</span>. Carbon anode, <span class="mono">20 cm</span>. Three nickel current collectors, each <span class="mono">5 cm</span> wide and <span class="mono">6.3 mm</span> thick.</dd></div>
+    <div><dt>Medium-current cell</dt><dd>Graphite crucible, <span class="mono">5 in OD × 4.5 in ID × 7 in</span>.</dd></div>
+    <div><dt>Bath composition</dt><dd class="mono">42 wt% MgF<sub>2</sub>, 53 wt% CaF<sub>2</sub>, 5 wt% MgO</dd></div>
+  </dl>
+  <p><span class="mono label">Key challenge</span><br>Fe pickup from iron or stainless steel hardware contaminates the alloy. The <span class="mono">35 cm</span> cell uses a graphite conductor to avoid this source of contamination.</p>
+  <div class="spec-scroll" tabindex="0" role="region" aria-label="Alloy composition by experiment (wt%)">
+  <table class="spec-table">
+    <caption>Alloy composition by experiment (wt%)</caption>
+    <thead><tr><th scope="col">Experiment</th><th scope="col">Current</th><th scope="col">Mg</th><th scope="col">Fe</th><th scope="col">Ca</th><th scope="col">Sn</th></tr></thead>
+    <tbody><tr><th scope="row">Exp. 1</th><td>50 A</td><td>1.59</td><td>0.50</td><td>1.10</td><td>98.59</td></tr><tr><th scope="row">Exp. 2</th><td>50 A</td><td>3.83</td><td>1.73</td><td>0.69</td><td>96.95</td></tr><tr><th scope="row">Exp. 3</th><td>500 A</td><td>1.73</td><td>3.84</td><td>0.32</td><td>94.12</td></tr><tr><th scope="row">Exp. 4</th><td>500 A</td><td>2.16</td><td>0.10</td><td>0.01</td><td>97.69</td></tr><tr><th scope="row">Exp. 5</th><td>500 A</td><td>4.54</td><td>0.56</td><td>0.21</td><td>94.89</td></tr></tbody>
+  </table>
+</div>
+  <p>Exp. 1 sums above 100 wt% as printed in the proof. Exp. 4 had the lowest Fe and Ca. Exp. 5 had the highest Mg.</p>
+</div>
+    </article>
+  <footer class="case-next mono">
+    <a href="differential.html">Read the ME 4323 case study →</a>
+  </footer>
+</main>
+</body>
+</html>
