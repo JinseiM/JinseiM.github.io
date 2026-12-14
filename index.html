@@ -15,79 +15,74 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=minimal">
+<link rel="stylesheet" href="style.css?v=portfolio">
 <script defer src="sheet.js"></script>
 </head>
 <body>
 
 <header class="sheet-bar wrap">
   <a href="index.html">JM</a>
-  <nav aria-label="Sections"><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="index.html#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav>
 </header>
 <main id="top" class="wrap">
-  <section class="hero" aria-labelledby="name">
-    <div>
-      <p class="annotation">Summer 2027 internship / May 11 to late August 2027</p>
-      <h1 id="name">Jinsei Murakawa</h1>
-
-      <p class="intro">I design, fabricate, and test hardware for materials research.</p>
-<address class="contact-lines">
-  <a href="mailto:jmurakawa@wpi.edu">jmurakawa@wpi.edu</a>
-  <a href="tel:+17819959080">(781) 995-9080</a>
-  <a href="https://www.linkedin.com/in/jinsei-murakawa">https://www.linkedin.com/in/jinsei-murakawa</a>
-</address>
-    </div>
-    <aside class="hero-data" aria-label="Education and drawing details">
-      <p class="mono">Worcester Polytechnic Institute</p>
-      <p>Mechanical Engineering BS/MS<br>Class of 2028 · GPA <span class="mono">3.75</span></p>
-      
-    </aside>
+  <section id="about" class="hero" aria-labelledby="name">
+    <p class="annotation">Summer 2027 internship / May 11 to late August 2027</p>
+    <h1 id="name">Jinsei Murakawa</h1>
+    <h2 class="about-title">About me</h2>
+    <p class="intro">I’m studying mechanical engineering in the BS/MS program at Worcester Polytechnic Institute, where I’m in the Class of 2028 with a 3.75 GPA. I design, fabricate, and test hardware for materials research.</p>
+    <ul class="working-notes">
+      <li><strong>Strengths</strong> Hands-on prototyping and fabrication, CAD, and experimental research.</li>
+      <li><strong>What I want to improve</strong> Taking CAD designs through prototype fit checks, including verifying contact, backlash, and clearance.</li>
+    </ul>
+    <a href="#projects">Learn more about my projects</a>
   </section>
 
-  <section id="projects">
+  <section id="projects" class="chapter">
     <h2>Projects</h2>
-
-    <article class="spec project-summary lab-summary">
-      <header>
-        <p class="mono label">P-01 / MP-LAB</p>
-        <h3>Molten-salt magnesium electrolysis</h3>
-        <p class="meta">WPI undergraduate researcher · Prof. Adam Powell · May to Oct 2026</p>
-      <p class="case-problem">Scale molten-salt magnesium electrolysis and recover magnesium from the alloy.</p></header>
-      <div class="lab-spread"><ol class="notes">
-          <li><h4>Electrolysis</h4><p>The team ran electrolysis at <b>500 A</b> with carbon anodes and sustained <b>1 A/cm²</b>. The anode effect occurred at about <b>1.5 A/cm²</b>.</p></li>
-          <li><h4>Distillation</h4><p>The team distilled <b>40:60 Mg:Sn</b> at <b>950–1050 °C</b> with a hold of about <b>3.5 h</b>. The condensate contained <b>98.3 wt% Mg</b>, with about <b>60.5% recovery</b>.</p></li>
-          <li><h4>My work</h4><p>Redesigned hardware in CAD, fabricated components, ran COMSOL heating simulations, and analyzed chemical test results.</p>
-          </li>
-        </ol></div>
-      <p class="case-read mono"><a href="mplab.html">Read the full case study →</a></p>
+    <article class="project-entry">
+      <figure><img src="electrolysis-150a-cage.jpg" width="2048" height="1536" alt="Electrode connections on the electrolysis cage" decoding="async"><figcaption>MP-LAB / Experiment 20, 150 A electrolysis cage</figcaption></figure>
+      <p class="label">MP-LAB / May to Oct 2026</p>
+      <h3>Molten-salt magnesium electrolysis</h3>
+      <p>I redesigned and fabricated parts for the electrolysis cell and distiller and ran COMSOL heating simulations. Our team ran electrolysis at <span class="mono">500 A</span> and recovered a condensate containing <span class="mono">98.3 wt% Mg</span>.</p>
+      <a href="mplab.html">Read the full case study →</a>
     </article>
-
-    <article class="spec project-summary gear-summary">
-      <header>
-        <p class="mono label">P-02 / ME 4323</p>
-        <h3>MAZ-64227 heavy-truck differential redesign</h3>
-        <p class="meta">Team course project · Summer 2026</p>
-      <p class="case-problem">Reduce thrust loading in the MAZ-64227 differential and design a dog clutch.</p></header>
-      <table class="summary-table" aria-label="Differential redesign summary"><tbody><tr><th scope="row">Side gear and pinion</th><td>Tooth counts changed from <b>16/11</b> to <b>18/13</b>, with a <b>7 mm</b> module. Axial force fell from <b>5.78</b> to <b>5.06 kN</b> (<b>−12.46%</b>). Thrust pressure fell from <b>1.03</b> to <b>0.90 MPa</b>.</td></tr><tr><th scope="row">Side-gear thrust washer</th><td>Outer diameter increased from <b>110</b> to <b>124 mm</b>, adding <b>45.1%</b> in area. Thrust pressure fell from <b>0.90</b> to <b>0.62 MPa</b> (<b>−31.1%</b>), for a total reduction of <b>39.8%</b>.</td></tr><tr><th scope="row">Dog clutch</th><td><b>6 teeth</b>, <b>2,490 N·m</b> design torque, and <b>50.3 MPa</b> bearing stress against an allowable range of <b>500–740 MPa</b>.</td></tr></tbody></table>
-      <p class="case-read mono"><a href="differential.html">Read the full case study →</a></p>
+    <article class="project-entry">
+      <figure><img src="differential-section.jpg" width="1850" height="2230" alt="Section view of the differential assembly" decoding="async"><figcaption>SolidWorks / Differential assembly section</figcaption></figure>
+      <p class="label">ME 4323 / Summer 2026</p>
+      <h3>MAZ-64227 heavy-truck differential redesign</h3>
+      <p>Our team revised the side gear and pinion geometry, enlarged the thrust washer, and designed a dog clutch. The redesign reduced calculated thrust pressure by <span class="mono">39.8%</span>.</p>
+      <a href="differential.html">Read the full case study →</a>
     </article>
   </section>
 
-  <section id="skills" class="index">
+  <section id="experience" class="chapter">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <p class="meta">May to Oct 2026 / Worcester, MA</p>
+        <h3>Undergraduate Researcher / MP-LAB, WPI</h3>
+        <p>Redesigned and fabricated electrolysis and distillation hardware, then supported heating simulations, chemical testing, and analysis.</p>
+        <a href="mplab.html">Read more about MP-LAB →</a>
+      </li>
+      <li>
+        <p class="meta">Maruichi and JPLex</p>
+        <h3>Tutor</h3>
+        <p>Tutored students through Maruichi and JPLex.</p>
+      </li>
+      <li>
+        <p class="meta">Worcester Polytechnic Institute / Worcester, MA</p>
+        <h3>Varsity soccer</h3>
+        <p>Played NCAA varsity soccer at WPI and earned NEWMAC Academic All-Conference recognition.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section id="skills" class="chapter">
     <h2>Skills</h2>
     <dl class="rows">
       <div><dt>CAD and simulation</dt><dd>SolidWorks, AutoCAD, COMSOL, CAD/CAM</dd></div>
       <div><dt>Computing and analysis</dt><dd>MATLAB, Python, Java, Excel</dd></div>
       <div><dt>Fabrication</dt><dd>Laser cutting, plasma cutting, welding, prototyping</dd></div>
-    </dl>
-  </section>
-
-  <section id="experience" class="index">
-    <h2>Experience</h2>
-    <dl class="rows">
-      <div><dt>Undergraduate Researcher</dt><dd>MP-LAB, WPI <span class="mono">/ May to Oct 2026</span></dd></div>
-      <div><dt>Tutor</dt><dd>Maruichi and JPLex</dd></div>
-      <div><dt>Varsity soccer</dt><dd>WPI · NCAA · NEWMAC Academic All-Conference</dd></div>
     </dl>
   </section>
   <footer id="contact" class="index">

@@ -65,3 +65,22 @@ figcaption { margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+.wrap { width: min(1024px, calc(100% - 48px)); }
+.hero { max-width: 68ch; }
+.about-title { font-size: 1.25rem; margin-top: 26px; margin-bottom: 0; }
+.working-notes { margin: 16px 0; padding-left: 19px; }
+.working-notes li + li { margin-top: 6px; }
+.working-notes strong { font-weight: 600; margin-right: 7px; }
+.chapter { border-top: 1px solid var(--rule); padding-top: 24px; margin-bottom: clamp(44px, 8vw, 84px); }
+.project-entry + .project-entry { margin-top: clamp(38px, 7vw, 72px); }
+.project-entry figure { margin-top: 0; }
+.project-entry h3 { margin-top: 5px; }
+.project-entry p:not(.label), .timeline li > p:not(.meta) { margin: 9px 0; max-width: 72ch; }
+.timeline { padding: 0; margin: 0; list-style: none; }
+.timeline li { position: relative; border-left: 1px solid var(--rule); padding: 0 0 24px 20px; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before { content: ""; position: absolute; inset: 8px auto auto -3px; width: 5px; height: 5px; background: var(--ink); }
+.timeline .meta { margin: 0 0 5px; }
+.case-page figure:first-of-type { margin-top: 18px; }
+@media (max-width: 520px) { .wrap { width: calc(100% - 32px); } }
